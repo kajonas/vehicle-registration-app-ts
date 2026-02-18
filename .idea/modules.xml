@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/vehicle-reg-backend-ts/vehicle-reg-backend-ts.iml" filepath="$PROJECT_DIR$/vehicle-reg-backend-ts/vehicle-reg-backend-ts.iml" />
+      <module fileurl="file://$PROJECT_DIR$/vehicle-registration-app-ts.iml" filepath="$PROJECT_DIR$/vehicle-registration-app-ts.iml" />
+    </modules>
+  </component>
+</project>
